@@ -9,7 +9,7 @@ Beekit 是由 [Beefic](https://beefic.com) 发起的开源 Java 组件库，面�
 | 模块 | 职责与现状 |
 | --- | --- |
 | [beekit-bom](beekit-bom/) | 统一管理组件版本。导入 BOM 本身不会引入任何组件。 |
-| [beekit-mybatis](beekit-mybatis/) | MyBatis 增强组件。目前仅完成模块搭建，尚无可直接使用的扩展功能。 |
+| [beekit-mybatis](beekit-mybatis/) | Core 提供基础实体 `BaseEntity` 和审计字段自动填充。Starter 自动注册默认处理器，详见[使用指南](beekit-mybatis/README.md)。 |
 
 ## 快速构建
 
